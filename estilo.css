@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+background: linear-gradient(to right, #009739 0%, #ffcc29 40%, #002776 100%);
+     
+}
+
+div{
+background-color: #011c50;    width: 375px;
+    height: 568px;
+    border-radius: 35px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr) ;
+    grid-template-rows: repeat(7,1fr) ;
+}
+
+input{ 
+    font-size: 48px;
+    background-color: #f4f5f8;
+    border: none;
+    outline: none;
+    text-align: right;
+    padding-top: 50px;
+    color:rgb(0, 0, 0);
+    grid-row:1/3;
+    grid-column: 1/5;
+    
+
+}
+
+button{
+font-size:24px;
+border: none;
+margin:7px;
+border-radius: 10px;
+cursor: pointer;
+color: rgb(255, 255, 255);
+}
+
+button:hover {
+    opacity: 0.65;
+
+}
+
+.botao-preto{
+    background: #303136;
+}
+
+.botao-azul{
+    background: #005DB2;
+}
+
+.botao-igual{
+  background:   #1991FF;
+  grid-row: 6/8;
+  grid-column: 4/5;
+}
+
+.botao-cinza{
+   background:  #616161;
+}
+
+.zero{
+    grid-column: 1/3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+div{
+    background-color: black;
+    height: 100vh;
+    width: 100vh;
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "aside main main"
+    "footer footer footer"
+    ;
+
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 4fr 1fr;
+}
+
+header{
+    background-color: #236456;
+    width: 100%;
+    height: 100%;
+    grid-area: header;
+
+   
+}
+
+main{
+    background-color: #9f06b6;
+    width: 100%;
+    height: 100%;
+    grid-area: main;
+}
+
+aside{
+    background-color: #a60303;
+    width: 100%;
+    height: 100%; 
+    grid-area: aside;
+}
+   
+
+footer{
+    background-color: #f4e91b;
+    width: 100%;
+    height: 100%;
+    grid-area: footer;
+}
